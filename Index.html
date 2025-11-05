@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #home{
+            background-color: #6f42c1;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: rgb(223, 186, 186)
+        }
+        header {
+            background-color: #35424a;
+            color: #eeafaf;
+            padding: 10px 0;
+            padding-bottom:2px;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #3a0d01;
+        }
+        nav a {
+            color: #fbcfcf;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        nav a:hover {
+            background-color: #575757;
+        }
+        img{
+            border-radius: 10%;
+            display: block;
+            margin: 20px auto;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #2c066f;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #387ba4;
+            color: #ffffff;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        #contact{
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+        table {
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 10px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+    </style>
+    
+</head>
+<body>
+    <header>
+        <h1>Portfolio</h1>
+    
+        <nav>
+            <ul>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </ul>
+            
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Welcome to My Portfolio</h2>
+        <p>This is the home page of my portfolio website. Here you can find information about me, my projects, and how to contact me.</p>       
+    </section>
+
+    <section>
+        <h2>About</h2>
+        <p>I am a web developer with a passion for creating beautiful and functional websites. </p>
+        <p>Application Support Engineer with significant experience in software troubleshooting, system updates, and user training.
+            Possess strong technical skills coupled with a knack for problem-solving and customer service.
+            Demonstrated ability to drive process improvements resulting in enhanced software performance. 
+            Committed to maintaining up-to-date IT skills through continuous learning and professional development courses.</p>
+        <img src="Image/Profile.jpg" alt="Profile Picture" width="200">
+    </section>
+    <section>
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Project 1:</strong> A personal blog website.</li>
+            <li><strong>Project 2:</strong> An e-commerce site for handmade crafts.</li>
+            <li><strong>Project 3:</strong> A portfolio website showcasing my work.</li>
+        </ul>
+    </section>
+    <section id="contact">
+         <table boarder="1">
+        <form>
+        <h2>Contact Me</h2>
+        <tr>
+            <td>
+                <label for="name">Name:</label> </td>
+                <td>
+                 <input type="text" placeholder="Enter your name">
+        
+            </td>
+        </tr>
+        <br>
+        <tr>
+            <td>
+                <label for="email">Email:</label> </td>
+                <td>
+                <input type="email" placeholder="Please enter your Mail Id">
+        
+            </td>
+        </tr>
+
+        <br>
+        
+         <tr>
+            <td>
+                <label for="subject">Subject:</label> </td>
+                <td>
+                 <input type="text" placeholder="subject">
+        
+            </td>
+        </tr>
+
+        <br>
+        
+         <tr>
+            <td>
+                <label for="message">Message:</label>
+                </td>
+                <td>
+              <textarea type="text" placeholder="Type your message here"></textarea>
+        
+            </td>
+        </tr>
+      
+        
+
+    </form>
+
+    </table>
+    </section>
+    
+    <footer>
+        <p>&copy; 2024 My Portfolio</p>
+    </footer>
+</body>
+</html>
